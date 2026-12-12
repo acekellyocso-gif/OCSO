@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173b2b">
+<title>Orange County Sheriff's Office | OCSO</title>
+<style>
+:root{--navy:#173b2b;--navy2:#204936;--gold:#c6a45b;--cream:#f4f1e9;--muted:#aeb8c5;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f5f7;color:#1b2c22;font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.topbar{background:#10291e;color:#dce3ec;font-size:12px;letter-spacing:.08em;padding:10px 6%;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 5px 20px #0002}
+.nav{max-width:1200px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:13px;font-weight:800;letter-spacing:.04em}.seal{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:11px;font-weight:900;text-align:center;line-height:1.1}.brand small{display:block;color:#c5ccd5;font-size:10px;letter-spacing:.2em;margin-top:4px}
+nav{display:flex;align-items:center;gap:22px;font-size:13px;font-weight:700;color:#e7ebf0}nav a:hover{color:var(--gold)}.nav-toggle{display:none;background:none;border:1px solid #6c8b75;color:white;padding:9px 12px;border-radius:4px}
+.hero{min-height:560px;background:linear-gradient(90deg,rgba(8,17,29,.96),rgba(8,17,29,.76) 52%,rgba(8,17,29,.30)),linear-gradient(135deg,#28563e,#10291e);color:white;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero:after{content:"OCSO";position:absolute;right:-25px;bottom:-75px;font-size:clamp(150px,27vw,360px);font-weight:900;color:#ffffff08;letter-spacing:-.08em}
+.hero-inner{width:min(1120px,90%);margin:auto;padding:85px 0;position:relative;z-index:1}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.23em;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,76px);line-height:.99;max-width:730px;margin:18px 0 22px;letter-spacing:-.04em}
+.hero p{max-width:590px;color:#d5dce5;font-size:17px;line-height:1.7}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{padding:14px 20px;border-radius:3px;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;display:inline-block;transition:.2s}.btn-gold{background:var(--gold);color:#111b28}.btn-gold:hover{background:#dfc27f;transform:translateY(-2px)}.btn-outline{border:1px solid #c6a45b;color:white}.btn-outline:hover{background:#ffffff12}
+.notice{background:#fff;border-left:4px solid var(--gold);padding:18px 22px;max-width:1120px;margin:-30px auto 0;position:relative;z-index:2;box-shadow:0 12px 35px #183b2b12;display:flex;gap:15px;align-items:center}.notice strong{font-size:12px;letter-spacing:.1em;color:#9b7937}.notice span{font-size:14px;color:#536071;line-height:1.5}
+section{padding:85px 24px}.wrap{max-width:1120px;margin:auto}.section-head{max-width:680px;margin-bottom:35px}.section-head .eyebrow{color:#9b7937}.section-head h2{font-size:clamp(30px,4vw,44px);margin:12px 0;color:var(--navy);letter-spacing:-.03em}.section-head p{color:#657184;line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e5e8ed;padding:26px;min-height:205px;box-shadow:0 8px 25px #173b2b08;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 15px 30px #173b2b12}.card-icon{width:42px;height:42px;border:1px solid #dfcfaa;color:#9b7937;display:grid;place-items:center;font-size:19px;margin-bottom:18px}.card h3{margin:0 0 10px;color:var(--navy);font-size:18px}.card p{margin:0;color:#697587;line-height:1.6;font-size:14px}.card a{display:inline-block;margin-top:17px;color:#9b7937;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.dark{background:var(--navy);color:white}.dark .section-head h2{color:white}.dark .section-head p{color:#b7c1ce}.division-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.division{padding:22px;border:1px solid #ffffff20;background:#ffffff08}.division b{color:var(--gold);font-size:12px;letter-spacing:.12em}.division h3{margin:10px 0 7px;font-size:19px}.division p{margin:0;color:#b8c3d0;font-size:13px;line-height:1.6}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.feature-panel{background:linear-gradient(145deg,#214a35,#10291e);padding:38px;color:white;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}.feature-panel:before{content:"SHERIFF";position:absolute;top:25px;right:-10px;font-size:66px;font-weight:900;color:#ffffff0a}.feature-panel h3{font-size:27px;margin:0 0 10px}.feature-panel p{color:#c3ccd7;line-height:1.7;margin:0}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}.value{border-top:2px solid var(--gold);padding:15px 0}.value strong{display:block;color:var(--navy);font-size:14px}.value span{font-size:13px;color:#6c7888;display:block;margin-top:5px}
+.recruit{background:#e9edf2}.recruit-box{background:white;padding:35px;display:flex;align-items:center;justify-content:space-between;gap:25px;border:1px solid #dfe4ea}.recruit-box h2{margin:0 0 10px;color:var(--navy);font-size:30px}.recruit-box p{margin:0;color:#667386;line-height:1.6;max-width:650px}
+footer{background:#0b2118;color:#dce3eb;padding:45px 24px 25px}.footer-inner{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.footer-brand{font-weight:800;letter-spacing:.06em}.footer-brand small{display:block;color:#9eabb9;font-size:11px;font-weight:400;margin-top:8px;letter-spacing:0}.footer-links{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:#c0cad5}.footer-links a:hover{color:var(--gold)}.copyright{max-width:1120px;margin:28px auto 0;padding-top:18px;border-top:1px solid #ffffff1a;color:#8391a2;font-size:11px;line-height:1.6}
+@media(max-width:850px){nav{display:none;position:absolute;top:100%;left:0;right:0;background:#173b2b;padding:18px 25px 25px;flex-direction:column;align-items:flex-start}nav.open{display:flex}.nav-toggle{display:block}.cards,.division-grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr;gap:30px}}
+@media(max-width:560px){.topbar{justify-content:center;text-align:center}.brand{font-size:12px}.seal{width:42px;height:42px}.hero{min-height:520px}.hero p{font-size:15px}.notice{width:90%;align-items:flex-start}.cards,.division-grid,.values{grid-template-columns:1fr}section{padding:65px 20px}.recruit-box{align-items:flex-start;flex-direction:column;padding:25px}.feature-panel{min-height:260px;padding:27px}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>ORANGE COUNTY, FLORIDA</span><span>PROFESSIONALISM · INTEGRITY · SERVICE</span></div>
+<header>
+  <div class="nav">
+    <a class="brand" href="#home"><span class="seal">OC<br>SO</span><span>ORANGE COUNTY<small>SHERIFF'S OFFICE</small></span></a>
+    <button class="nav-toggle" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">MENU ☰</button>
+    <nav>
+      <a href="#about">ABOUT</a><a href="#divisions">DIVISIONS</a><a href="#leadership">LEADERSHIP</a><a href="#recruitment">RECRUITMENT</a><a href="#contact">CONTACT</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="eyebrow">Orange County · Florida</div>
+    <h1>Serving our community.<br>Protecting our future.</h1>
+    <p>Welcome to the Orange County Sheriff's Office information portal. Explore our divisions, learn about our standards, and discover opportunities to serve.</p>
+    <div class="actions"><a class="btn btn-gold" href="#about">Explore OCSO</a><a class="btn btn-outline" href="#recruitment">Join the Office</a></div>
+  </div>
+</section>
+<div class="notice"><strong>PUBLIC INFORMATION</strong><span>This website is a community roleplay project and is not an official Orange County Sheriff's Office government website.</span></div>
+
+<section id="about">
+  <div class="wrap split">
+    <div>
+      <div class="section-head"><div class="eyebrow">Who we are</div><h2>Committed to service and accountability.</h2><p>The Orange County Sheriff's Office is presented here as a roleplay law-enforcement organization focused on public service, responsible leadership, and professional standards.</p></div>
+      <div class="values">
+        <div class="value"><strong>Integrity</strong><span>Act honestly and take responsibility.</span></div>
+        <div class="value"><strong>Professionalism</strong><span>Represent the office with respect.</span></div>
+        <div class="value"><strong>Accountability</strong><span>Follow policy and document decisions.</span></div>
+        <div class="value"><strong>Service</strong><span>Put community safety first.</span></div>
+      </div>
+    </div>
+    <div class="feature-panel"><h3>One office. One mission.</h3><p>Our members work together across specialized units and support functions to provide coordinated, consistent service throughout the county.</p></div>
+  </div>
+</section>
+
+<section class="dark" id="divisions">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Specialized operations</div><h2>Divisions & units</h2><p>Explore the teams that support patrol operations, specialized response, traffic safety, and community services.</p></div>
+    <div class="division-grid">
+      <article class="division"><b>01 / FIELD OPERATIONS</b><h3>Patrol Division</h3><p>Provides general law-enforcement services, responds to calls, and supports daily county operations.</p></article>
+      <article class="division"><b>02 / SPECIAL OPERATIONS</b><h3>SWAT</h3><p>Provides specialized support for incidents requiring additional coordination, training, and resources.</p></article>
+      <article class="division"><b>03 / SPECIAL OPERATIONS</b><h3>Emergency Response Team</h3><p>Supports coordinated responses to critical incidents when activated by authorized command staff.</p></article>
+      <article class="division"><b>04 / CANINE SERVICES</b><h3>K9 Unit</h3><p>Provides trained canine-handler support for approved department assignments.</p></article>
+      <article class="division"><b>05 / ROADWAY SAFETY</b><h3>Traffic Safety</h3><p>Supports traffic enforcement, roadway safety initiatives, and collision-related operations.</p></article>
+      <article class="division"><b>06 / COMMUNITY SERVICE</b><h3>Constable Division</h3><p>Performs assigned service duties and supports authorized department functions.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="leadership">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Organization</div><h2>Leadership & command</h2><p>Clear leadership helps maintain consistent standards, communication, and accountability throughout the office.</p></div>
+    <div class="cards">
+      <article class="card"><div class="card-icon">★</div><h3>Sheriff</h3><p>Leads the office, establishes priorities, and oversees overall department operations.</p></article>
+      <article class="card"><div class="card-icon">◆</div><h3>Undersheriff</h3><p>Assists the Sheriff and coordinates command-level responsibilities.</p></article>
+      <article class="card"><div class="card-icon">▣</div><h3>Command Staff</h3><p>Oversees divisions, supports supervisors, and ensures policies are followed.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="recruit" id="recruitment">
+  <div class="wrap">
+    <div class="recruit-box"><div><div class="eyebrow">Serve with purpose</div><h2>Interested in joining OCSO?</h2><p>Learn about department expectations, available positions, training requirements, and the application process. Replace this button with your recruitment form or Discord application link.</p></div><a class="btn btn-gold" href="#contact">Recruitment Info</a></div>
+  </div>
+</section>
+</main>
+<footer id="contact">
+  <div class="footer-inner">
+    <div class="footer-brand">ORANGE COUNTY SHERIFF'S OFFICE<small>Orange County, Florida · Community roleplay project</small></div>
+    <div class="footer-links"><a href="#about">About</a><a href="#divisions">Divisions</a><a href="#leadership">Leadership</a><a href="#recruitment">Recruitment</a><a href="#home">Back to top ↑</a></div>
+  </div>
+  <div class="copyright">© 2026 OCSO Community Roleplay. This site is independently operated and is not affiliated with or endorsed by Orange County, Florida, or the official Orange County Sheriff's Office. Replace placeholder content, leadership names, and application links before publishing.</div>
+</footer>
+</body>
+</html>
